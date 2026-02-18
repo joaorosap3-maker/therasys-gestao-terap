@@ -1,0 +1,8 @@
+{
+  "name": "TheraSys™ - Gestão Terapêutica",
+  "description": "Uma plataforma editorial avançada desenhada para simplificar o cotidiano clínico, permitindo a gestão de Procedimentos Operacionais Padrão (POPs), conformidade regulatória e automação assistida por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
